@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.16",
-  "apk": "Cabane-0.16.apk",
-  "sha256": "054329e2003ccb740ea11b3494422371684597acd891e0310d01527bea0308c3",
-  "notes": "L'animal parle de tout, plein de nouvelles histoires, et un menu pour s'occuper de lui : manger, douche, dents, jardin, docteur..."
+  "versionCode": 20,
+  "versionName": "0.18",
+  "apk": "Cabane-0.18.apk",
+  "sha256": "5e5e3a3a90cad5e5c3dc682c101959219b2ff2bcec972c5d6e54073a1700361c",
+  "notes": "Deux portes pour ranger, 43 histoires de plus, cinq nouveaux jeux."
 }
