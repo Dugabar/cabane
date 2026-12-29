@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7",
-  "apk": "Cabane-0.7.apk",
-  "sha256": "87500e3abbcfada03645ef0cc1bfa3383fee8ba2d61c9071f738258e535b8b6f",
-  "notes": "Cabane se met à jour toute seule."
+  "versionCode": 9,
+  "versionName": "0.8",
+  "apk": "Cabane-0.8.apk",
+  "sha256": "666add6589e262ac7c9c55639d5ddfb72d4d63f1cbfa2550d9783f82de4ae01c",
+  "notes": "Voix rigolotes, memory, compter jusqu'à 5, un petit animal et une pause pendant la charge."
 }
