@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.10",
-  "apk": "Cabane-0.10.apk",
-  "sha256": "d47820d77351fc47f0f40768ee5115f4f719e25639dbd173374edbd0a858ebeb",
-  "notes": "Météo là où est la tablette, catégorie Tablette, aide pas à pas pour les parents, animal habillé selon le temps, saisons et fêtes, carte surprise. Le bouton maison ne gêne plus dans les applis."
+  "versionCode": 14,
+  "versionName": "0.12",
+  "apk": "Cabane-0.12.apk",
+  "sha256": "246a9bace8e2d1cebe2888e081e5425b9b4458e43d6548730df5e9893037d652",
+  "notes": "30 animaux à habiller, 18 décors, les fêtes de l'année, cache-cache, gommettes et coloriages."
 }
