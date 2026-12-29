@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.13",
-  "apk": "Cabane-0.13.apk",
-  "sha256": "b056835b9f0888cca24fcb54069e735b64d8f2d92583b646eb47840ad0dbc557",
-  "notes": "Petite cuisine, 11 histoires à toucher et la chambre de l'animal à décorer."
+  "versionCode": 18,
+  "versionName": "0.16",
+  "apk": "Cabane-0.16.apk",
+  "sha256": "054329e2003ccb740ea11b3494422371684597acd891e0310d01527bea0308c3",
+  "notes": "L'animal parle de tout, plein de nouvelles histoires, et un menu pour s'occuper de lui : manger, douche, dents, jardin, docteur..."
 }
