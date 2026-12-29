@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8",
-  "apk": "Cabane-0.8.apk",
-  "sha256": "666add6589e262ac7c9c55639d5ddfb72d4d63f1cbfa2550d9783f82de4ae01c",
-  "notes": "Voix rigolotes, memory, compter jusqu'à 5, un petit animal et une pause pendant la charge."
+  "versionCode": 10,
+  "versionName": "0.9",
+  "apk": "Cabane-0.9.apk",
+  "sha256": "d29a202ece297b59b399b0116b60d8ff9b3b2396b4f417a3971c9b1c39cd7e40",
+  "notes": "Nouvel accueil plus simple, vraie météo et vraie lune dans le décor, bouton maison."
 }
