@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.1",
-  "apk": "Cabane-0.9.1.apk",
-  "sha256": "b0e45d0a1d135dff4c6696a10bb90ccf8070dbc0ff8fbe8a1debd52a581286f9",
-  "notes": "Retour de l'ancien accueil, avec ses boutons de catégories."
+  "versionCode": 12,
+  "versionName": "0.10",
+  "apk": "Cabane-0.10.apk",
+  "sha256": "d47820d77351fc47f0f40768ee5115f4f719e25639dbd173374edbd0a858ebeb",
+  "notes": "Météo là où est la tablette, catégorie Tablette, aide pas à pas pour les parents, animal habillé selon le temps, saisons et fêtes, carte surprise. Le bouton maison ne gêne plus dans les applis."
 }
