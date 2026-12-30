@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.27",
-  "apk": "Cabane-0.27.apk",
-  "sha256": "feb93ec8d116c9d3922b23e9a62517c4ab6b393846096c4a0fba1fffea014275",
-  "notes": "Le magasin, Allô ?, la piste de billes et le petit robot. Memory avec des objets, des bruits et vos photos. Piano, tambours et cloches. Des fins de jeu variées."
+  "versionCode": 30,
+  "versionName": "0.28",
+  "apk": "Cabane-0.28.apk",
+  "sha256": "6df0dfeb65c7603f6bfb910e89c30fa4d79e0269e862e3ba781d950b18c02cce",
+  "notes": "Des niveaux dans 32 jeux, qui suivent ses réussites et redeviennent plus faciles après une partie difficile. Réglables dans l'espace parent."
 }
