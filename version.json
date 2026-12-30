@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.22",
-  "apk": "Cabane-0.22.apk",
-  "sha256": "972e446f44f2cc4051187b8c8e31860ad9d36704b732174521a6f76e93385315",
-  "notes": "Toilettes refaites, jeux plus clairs, et trois nouveaux jeux : les bulles, trier, le collier."
+  "versionCode": 25,
+  "versionName": "0.23",
+  "apk": "Cabane-0.23.apk",
+  "sha256": "b0d335ad7094eb20a735c4960ac5761d64b4442440b2ae9d2f68d040f66045f6",
+  "notes": "La chambre s'aménage : déplacer, ajouter, enlever et ranger les objets"
 }
