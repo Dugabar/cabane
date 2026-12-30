@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.28",
-  "apk": "Cabane-0.28.apk",
-  "sha256": "6df0dfeb65c7603f6bfb910e89c30fa4d79e0269e862e3ba781d950b18c02cce",
-  "notes": "Des niveaux dans 32 jeux, qui suivent ses réussites et redeviennent plus faciles après une partie difficile. Réglables dans l'espace parent."
+  "versionCode": 31,
+  "versionName": "0.29",
+  "apk": "Cabane-0.29.apk",
+  "sha256": "1d9a8c11b1ffe642b215091feb06b0ed396eb1e65b66f579a84487445b0988c3",
+  "notes": "Plein de choses à faire : quatre plats, trente gommettes, douze coloriages, des métiers, et de petits trésors dans son monde."
 }
