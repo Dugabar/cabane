@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.44",
-  "apk": "Cabane-0.44.apk",
-  "sha256": "4957226bb8a198fdc1593e265d4915e1cfb5e8694132092c3b8a18a646a29a9e",
-  "notes": "Toutes les fêtes s'animent dans le bandeau, toute la journée."
+  "versionCode": 45,
+  "versionName": "0.45",
+  "apk": "Cabane-0.45.apk",
+  "sha256": "bb841299028d2433b4f1214478f14d637b2bd527454e1cd688c275611459fcd3",
+  "notes": "Il devient le marchand du magasin, ses légumes et son véhicule voyagent d'un jeu à l'autre, des amis pour son animal, et « Jeux du moment » dans l'espace parent."
 }
